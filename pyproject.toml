@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ruststor-cinder-driver"
+version = "1.2.149"
+description = "Official OpenStack Cinder Volume Driver for RustStor distributed NVMe block storage"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+authors = [
+  { name = "RustStor", email = "hoannv46@gmail.com" },
+]
+keywords = ["openstack", "cinder", "block-storage", "nvme", "ruststor", "sds"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: System Administrators",
+  "Intended Audience :: Information Technology",
+  "License :: OSI Approved :: Apache Software License",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: System :: Systems Administration",
+]
+dependencies = [
+  "requests>=2.28.0",
+]
+
+[project.urls]
+Homepage = "https://ruststor.com"
+Documentation = "https://github.com/ruststor/ruststor/blob/main/docs/architecture/10-openstack-integration.md"
+Repository = "https://github.com/ruststor/cinder-driver"
+Issues = "https://github.com/ruststor/cinder-driver/issues"
+
+[tool.setuptools.packages.find]
+include = ["ruststor*"]
