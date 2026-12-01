@@ -10,7 +10,7 @@ readme = "README.md"
 license = { text = "Apache-2.0" }
 requires-python = ">=3.9"
 authors = [
-  { name = "RustStor", email = "hoannv46@gmail.com" },
+  { name = "RustStor", email = "contact@ruststor.com" },
 ]
 keywords = ["openstack", "cinder", "block-storage", "nvme", "ruststor", "sds"]
 classifiers = [
